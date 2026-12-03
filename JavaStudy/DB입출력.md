@@ -77,13 +77,13 @@ ps.close();
 ```
 
 ### ResultSet
-- SQL문의 SELECT문에 기술된 컬럼으로 구성된 행의 집합
-- 커서(행을 가리키는 포인터)가 있는 행의 데이터만 읽을 수 있다.
-- 실제 가져온 데이터 행의 앞과 뒤에 beforeFirst행과 afterLast행이 붙는다.
-- 최초 커서는 beforeFirst커서를 가리킨다.
-- first행을 읽기 위해 next() 메소드 사용
-- 이동한 행에 데이터가 있다면 true, 없다면 false
-- 각 컬럼의 값은 Getter 메소드로 데이터 타입에 따라 읽을 수 있다.
+1. SQL문의 SELECT문에 기술된 컬럼으로 구성된 행의 집합
+2. 커서(행을 가리키는 포인터)가 있는 행의 데이터만 읽을 수 있다.
+3. 실제 가져온 데이터 행의 앞과 뒤에 beforeFirst행과 afterLast행이 붙는다.
+4. 최초 커서는 beforeFirst커서를 가리킨다.
+5. first행을 읽기 위해 next() 메소드 사용
+6. 이동한 행에 데이터가 있다면 true, 없다면 false
+7. 각 컬럼의 값은 Getter 메소드로 데이터 타입에 따라 읽을 수 있다.
 
 ```java
 ResultSet rs=ps.executeQuery();

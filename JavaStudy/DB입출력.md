@@ -94,6 +94,6 @@ while(rs.next()){
 //afterLast 행으로 이동한 경우
 ```
 
-CHAR, VARCHAR2, CLOB 타입은 String으로 받기
-NUMBER 타입은 int 또는 double로 받기
-DATE 타입은 java.util.Date 클래스로 받기
+- CHAR, VARCHAR2, CLOB 타입은 String으로 받기
+- NUMBER 타입은 int 또는 double로 받기
+- DATE 타입은 java.util.Date 클래스로 받기
